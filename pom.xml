@@ -29,6 +29,6 @@
                 <artifactId>spring-boot-maven-plugin</artifactId>
             </plugin>
         </plugins>
-        <finalName>reservasDana</finalName>
+        <finalName>reservas</finalName>
     </build>
 </project>
